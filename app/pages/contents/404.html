@@ -1,0 +1,65 @@
+{{ define "title" }}
+    <title>404</title>
+{{ end }}
+
+{{ define "content" }}
+    <style>
+        h1 {
+            font-size: 3rem;
+            color: #fea56b;
+            margin-top: 2.1%;
+        }
+
+        img {
+            width: 50%;
+        }
+
+        p {
+            font-size: 1.6em;
+            font-weight: 700;
+            color: #edf2fc;
+            margin-bottom: 1rem;
+        }
+
+        @media (max-width: 1280px) {
+            h1 {
+                font-size: 2.3em;
+            }
+            p {
+                font-size: 1.3em;
+            }
+        }
+
+        @media (max-width: 912px) {
+            h1 {
+                font-size: 1.9em;
+            }
+            p {
+                font-size: 1.1em;
+            }
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.3em;
+            }
+            p {
+                font-size: 1.3em;
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 1.9em;
+            }
+            p {
+                font-size: 1.1em;
+            }
+        }
+    </style>
+
+    <h1>ERROR</h1>
+    <img src="./app/assets/404 Error-pana.svg">
+    <p>Oops! Page not found.</p>
+    <a href="/">Go back to homepage</a>
+{{ end }}

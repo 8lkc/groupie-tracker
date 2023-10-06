@@ -1,0 +1,247 @@
+@media (max-width: 1280px) {
+    header ul li {
+        font-size: 1rem;
+    }
+
+    main {
+        height: 57rem;
+    }
+
+    #container .cards-field .card {
+        width: 14rem;
+    }
+    #container .cards-field .card a {
+        padding: 0.4rem;
+        font-size: 0.9rem;
+    }
+    #container .cards-field .card h2 {
+        font-size: 0.9rem;
+    }
+
+    #logo {
+        width: 5.4rem;
+    }
+
+    #theme-toggle {
+        width: 2.1rem;
+    }
+
+    .big-up a {
+        font-size: 1rem;
+        border-width: 3px;
+    }
+    .big-up h1 {
+        font-size: 3.6rem;
+    }
+    .big-up h2 {
+        font-size: 1.8rem;
+    }
+    .big-up p {
+        line-height: 1rem;
+        font-size: 0.9rem;
+    }
+
+    .images-box .back-image {
+        width: 21rem;
+        top: 16.5rem;
+        right: 6.3rem;
+    }
+    .images-box .front-image {
+        width: 32rem;
+        top: 16rem;
+        }
+        .images-box:hover .front-image {
+            top: 11.5rem;
+    }
+}
+
+@media (max-width: 1024px) {
+    .big-up {
+        margin-left: 3rem;
+        padding-top: 12rem;
+    }
+    .big-up a {
+        font-size: 1rem;
+        border-width: 3px;
+    }
+    .big-up h1 {
+        font-size: 3rem;
+    }
+    .big-up h2 {
+        font-size: 1.6rem;
+    }
+    .big-up p {
+        line-height: 1rem;
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 912px) {
+    header ul li {
+        font-size: 1rem;
+    }
+
+    main {
+        height: 57rem;
+    }
+
+    #container .cards-field .card {
+        width: 12rem;
+    }
+    #container .cards-field .card a {
+        padding: 0.3rem;
+        font-size: 0.7rem;
+    }
+    #container .cards-field .card h2 {
+        font-size: 0.7rem;
+    }
+
+    #logo {
+        width: 5.4rem;
+    }
+
+    #theme-toggle {
+        width: 2.1rem;
+    }
+
+    .big-up {
+        padding-top: 7rem;
+    }
+    .big-up a {
+        font-size: 1rem;
+        border-width: 3px;
+    }
+    .big-up h1 {
+        font-size: 3.6rem;
+    }
+    .big-up h2 {
+        font-size: 1.8rem;
+    }
+    .big-up p {
+        line-height: 1rem;
+        font-size: 0.9rem;
+    }
+
+    .images-box .back-image {
+        width: 24.5rem;
+        top: 27rem;
+        right: 7rem;
+    }
+    .images-box .front-image {
+        width: 36rem;
+        top: 27rem;
+        }
+        .images-box:hover .front-image {
+            top: 21rem;
+    }
+}
+
+@media (max-width: 768px) {
+    header ul li {
+        font-size: 0.9rem;
+        margin-inline: 0.9rem;
+    }
+
+    main {
+        height: 57rem;
+    }
+
+    #container .cards-field .card {
+        width: 10rem;
+    }
+    #container .cards-field .card a {
+        font-size: 0.6rem;
+    }
+    #container .cards-field .card h2 {
+        font-size: 0.6rem;
+    }
+
+    #logo {
+        width: 4.8rem;
+    }
+
+    #theme-toggle {
+        width: 1.9rem;
+    }
+
+    .big-up a {
+        font-size: 0.9rem;
+        border-width: 3px;
+    }
+    .big-up h1 {
+        font-size: 3.4rem;
+    }
+    .big-up h2 {
+        font-size: 1.6rem;
+    }
+    .big-up p {
+        line-height: 0.9rem;
+        font-size: 0.8rem;
+    }
+
+    .images-box img {
+        transition: top 1s, right 1s;
+    }
+    .images-box .back-image {
+        width: 24.5rem;
+        top: 27rem;
+        right: 7rem;
+    }
+    .images-box .front-image {
+        width: 36rem;
+        top: 27rem;
+        }
+        .images-box:hover .front-image {
+            top: 21rem;
+    }
+}
+
+@media (max-width: 480px) {
+    header ul li {
+        font-size: 0.7rem;
+    }
+
+    main {
+        height: 54rem;
+    }
+
+    #logo {
+        width: 4.1rem;
+    }
+
+    #theme-toggle {
+        width: 1.6rem;
+    }
+
+    .big-up a {
+        font-size: 0.7rem;
+        border-width: 3px;
+    }
+    .big-up h1 {
+        font-size: 3rem;
+    }
+    .big-up h2 {
+        font-size: 1.4rem;
+    }
+    .big-up p {
+        line-height: 0.8rem;
+        font-size: 0.7rem;
+        margin-right: 10%;
+    }
+
+    .images-box img {
+        transition: top 1s, right 1s;
+    }
+    .images-box .back-image {
+        width: 17rem;
+        top: 28rem;
+        right: 5rem;
+    }
+    .images-box .front-image {
+        width: 25rem;
+        top: 28rem;
+        }
+        .images-box:hover .front-image {
+            top: 25rem;
+    }
+}

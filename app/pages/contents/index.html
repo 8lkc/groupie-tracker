@@ -1,0 +1,28 @@
+{{ define "content" }}
+    <main>
+        <div class="big-up">
+            <h2>Welcome to</h2>
+            <h1>GROUPIE TRACKER</h1>
+            <p>We offer you the opportunity to browse a wide range of artists from different horizons.</p>
+            <p>So, keep up to date with the activities of your favorite artists.</p>
+            <a href="#container">Let's go</a>
+        </div>
+
+        <div class="images-box">
+            <img src="./app/assets/v790-nunny-24_2.png" class="back-image">
+            <img src="./app/assets/microphone-headphones.png" class="front-image">
+        </div>
+    </main>
+
+    <div id="container">
+        <div class="cards-field">
+            {{ range . }}
+                <div class="card">
+                    <img src="{{ .Image }}">
+                    <h2 class="title">{{ .Name }}</h2>
+                    <a href="/details?id={{ .Id }}">See more</a>
+                </div>
+            {{ end }}
+        </div>
+    </div>
+{{ end }}

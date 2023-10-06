@@ -1,0 +1,72 @@
+{{ define "content" }}
+    <div id="container">
+        <div class="cards-field" style="justify-content: space-around">
+            <div class="cards-field">
+                <div class="field">
+                    <h1 style="margin-bottom: 2.1rem">{{ .Name }}</h1>
+                    <img src="{{ .Image }}" alt="">
+                </div>
+
+                <div class="field">
+                    <h2 class="primary" style="margin-bottom: 0.7rem">Member(s)</h2>
+                    <ul>
+                        {{ range .Members }}
+                            <li>{{ . }}</li>
+                        {{ end }}
+                    </ul>
+                </div>
+            </div>
+
+            <div style="display: block">
+                <div class="field">
+                    <div style="display: block">
+                        <h2 class="primary">Created at :</h2>
+                        <li>{{ .CreationDate }}</li>
+                    </div>
+                </div>
+
+                <div class="field">
+                    <div style="display: block">
+                        <h2 class="primary">Date of first album :</h2>
+                        <li>{{ .FirstAlbum }}</li>
+                    </div>
+                </div>
+            </div>
+
+            <div class="events">
+                <div class="field">
+                    <h2 class="primary" style="margin-bottom: 0.7rem">Concert dates :</h2>
+                    <ul>
+                        {{ range .Dates }}
+                            <li>{{ . }}</li>
+                        {{ end }}
+                    </ul>
+                </div>
+
+                <div class="field">
+                    <h2 class="primary" style="margin-bottom: 0.7rem">Locations :</h2>
+                    <ul>
+                        {{ range .Locations }}
+                            <li>{{ . }}</li>
+                        {{ end }}
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <h1 class="secondary" style="text-align: center">Planning</h1>
+
+        <div class="events">
+            {{ range $key, $values := .Relations }}
+                <div class="field">
+                    <h2 class="primary">{{ $key }} :</h2>
+                    <ul>
+                        {{ range $values }}
+                            <li>{{ . }}</li>
+                        {{ end }}
+                    </ul>
+                </div>
+            {{ end }}
+        </div>
+    </div>
+{{ end }}
